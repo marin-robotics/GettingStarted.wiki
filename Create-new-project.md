@@ -12,6 +12,12 @@ pros lsusb
 pros v5 status
 ```
 
+To make and upload:
+```sh
+pros make all
+pros upload
+```
+
 ## Common errors
 
 see: https://pros.cs.purdue.edu/v5/tutorials/general/coding-faq.html
