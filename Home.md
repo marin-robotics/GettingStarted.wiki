@@ -1,13 +1,15 @@
-# Welcome to the Marin Robotics "Getting Started" wiki!
+# Marin Robotics "Getting Started" Wiki
+Welcome!
 
-## Hardware:
+## Hardware
 - Vex V5
 
-## Software:
+## Software
 - PROS (with Okapi)
   - [Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
 
-## Useful documentation:
+## Useful documentation
+
 - [Purdue Sigbots](https://wiki.purduesigbots.com/) - this is the best online documentation I've found so far (hardware, PROS, Okapi)
 - [PROS documentation home](https://pros.cs.purdue.edu/v5/index.html)
 - [PROS first time user guide](https://pros.cs.purdue.edu/v5/getting-started/new-users.html)
