@@ -1,8 +1,29 @@
 # Installing PROS platform
 
+> The best way to install PROS is by first installing [VS Code](https://code.visualstudio.com/).
+from: https://pros.cs.purdue.edu/v5/getting-started/index.html
+
+## Installing via VSCode Extension
+
+1) Install the VSCode PROS Extension
+
+Install the VSCode extension:
+```sh
+https://marketplace.visualstudio.com/items?itemName=sigbots.pros
+```
+
+2) Inside the PROS VSCode extension.
+see: https://pros.cs.purdue.edu/v5/getting-started/index.html
+
+---
+
+# OLD:
+
+## NOTE: THE DOCUMENTATION ON THE INSTALL SITE DIDN'T WORK
+
 see: https://pros.cs.purdue.edu/v5/getting-started/#installing-pros
 
-## MacOS on Apple Silicon
+### MacOS on Apple Silicon
 
 Install homebrew if not installed:
 ```sh
@@ -24,10 +45,6 @@ Install the CLI (not sure if already installed by Homebrew):
 python3 -m pip install pros-cli
 ```
 
-# Installing VSCode PROS Extension
-Install the VSCode extension:
-```sh
-https://marketplace.visualstudio.com/items?itemName=sigbots.pros
-```
+
 
 
