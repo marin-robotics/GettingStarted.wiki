@@ -24,6 +24,7 @@ Install the CLI (not sure if already installed by Homebrew):
 python3 -m pip install pros-cli
 ```
 
+# VSCode PROS Extension
 Install the VSCode extension:
 ```sh
 https://marketplace.visualstudio.com/items?itemName=sigbots.pros
