@@ -5,8 +5,7 @@ Hardware:
 
 Software:
 - PROS (with Okapi)
-
-- [Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
+  - [Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
 
 Useful documentation:
 - [Purdue Sigbots](https://wiki.purduesigbots.com/) - this is the best online documentation I've found so far for the PROS and Okapi libraries
