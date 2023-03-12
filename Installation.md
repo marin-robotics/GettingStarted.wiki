@@ -13,6 +13,7 @@ Register the PROS homebrew repo and install:
 ```sh
 brew tap osx-cross/arm && brew install arm-gcc-bin
 brew tap purduesigbots/pros
+# if using PROS editor instead of vscode editor:
 brew install --cask pros-editor 
 # if using Vex vision sensor:
 brew install vcs-vision
