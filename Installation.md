@@ -18,9 +18,14 @@ brew install --cask pros-editor
 brew install vcs-vision
 ```
 
-Install the CLI:
+Install the CLI (not sure if already installed by Homebrew):
 ```sh
 python3 -m pip install pros-cli
+```
+
+Install the VSCode extension:
+```sh
+https://marketplace.visualstudio.com/items?itemName=sigbots.pros
 ```
 
 
