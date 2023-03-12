@@ -1,5 +1,4 @@
-# Marin Robotics "Getting Started" Wiki
-Welcome!
+# Welcome!
 
 ## Hardware
 - Vex V5
