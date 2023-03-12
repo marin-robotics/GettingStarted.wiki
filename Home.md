@@ -1,4 +1,10 @@
-Welcome to the GettingStarted wiki!
+Welcome to the Marin Robotics "Getting Started" wiki!
+
+Hardware:
+- Vex V5
+
+Software:
+- PROS (with Okapi)
 
 - [Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
 
