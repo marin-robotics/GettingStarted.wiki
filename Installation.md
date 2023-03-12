@@ -1,4 +1,4 @@
-# Installing PROS
+# Installing PROS platform
 
 see: https://pros.cs.purdue.edu/v5/getting-started/#installing-pros
 
@@ -24,7 +24,7 @@ Install the CLI (not sure if already installed by Homebrew):
 python3 -m pip install pros-cli
 ```
 
-# VSCode PROS Extension
+# Installing VSCode PROS Extension
 Install the VSCode extension:
 ```sh
 https://marketplace.visualstudio.com/items?itemName=sigbots.pros
