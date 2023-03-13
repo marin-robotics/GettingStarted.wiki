@@ -7,7 +7,7 @@
 ## Software
 - PROS (with Okapi)
   - [Youtube PROS intro](https://www.youtube.com/watch?v=MwgwUcgQmvc&list=PLr3wouhOCcpcK45nuKZlwYtBya85GXSdc&ab_channel=Michael4411S)
-  - [Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
+  - [PROS Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
   - [PROS documentation home](https://pros.cs.purdue.edu/v5/index.html)
   - [PROS first time user guide](https://pros.cs.purdue.edu/v5/getting-started/new-users.html)
   - [PROS Okapi library](https://okapilib.github.io/OkapiLib/index.html)
