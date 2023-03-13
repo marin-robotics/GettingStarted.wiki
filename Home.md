@@ -2,6 +2,7 @@
 
 ## Hardware
 - Vex V5
+- [Building a robot in Fusion 360](https://youtu.be/rA5mKtSOTEo)
 
 ## Software
 - PROS (with Okapi)
