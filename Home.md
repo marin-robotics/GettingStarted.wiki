@@ -5,7 +5,8 @@
 - [Building a robot in Fusion 360](https://youtu.be/rA5mKtSOTEo)
 
 ## Software
-- PROS (with Okapi)
+We use PROS instead of Vexcode:
+- PROS
   - [Youtube PROS intro](https://www.youtube.com/watch?v=MwgwUcgQmvc&list=PLr3wouhOCcpcK45nuKZlwYtBya85GXSdc&ab_channel=Michael4411S)
   - [PROS Installation](https://github.com/marin-robotics/GettingStarted/wiki/Installation)
   - [PROS documentation home](https://pros.cs.purdue.edu/v5/index.html)
