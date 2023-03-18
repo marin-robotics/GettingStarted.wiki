@@ -31,8 +31,6 @@ int delay_one = 500;
 int delay_two = 1000;
 
 void initialize() {
-
-
     pros::lcd::initialize();
     pros::lcd::set_text(1, "Hello David User!");
    
@@ -49,5 +47,19 @@ void opcontrol() {
 		pros::delay(20);
 	}
 }
+```
 
+Note: 
+- integer was passed by address and derefenced by ` *(int*)params`.  
+- the integer i must be global scope, otherwise it is a random address (??)
+
+```cpp
+void my_fn_1(void* params){
+    int delay = *(int*)params;
+}
+
+int i = 0;
+void initialize() {
+    pros::Task my_task1(my_fn_1, &i, "My Task Name");
+}
 ```
