@@ -6,7 +6,7 @@ using namespace okapi;
 ```
 
 2) to use Okapi motor drives (tank vs arcade):
-```cppp
+```cpp
 #include "main.h"
 #include "okapi/api.hpp"
 
