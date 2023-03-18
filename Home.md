@@ -17,7 +17,6 @@ We use PROS instead of Vexcode:
 
 - [Purdue Sigbots](https://wiki.purduesigbots.com/) - this is the best online documentation I've found so far (hardware, PROS, Okapi)
 
-## New Resources
+## Experimental Resources
 - [LemLib](https://github.com/LemLib/LemLib) "An easy to use and feature-rich PROS template for the Vex V5"
-
-
+- [Motion Profile](https://github.com/ichenglin/Motion_Profile) "An experiment project that generates continuous trapezoidal and sigmoid motion profiles."
