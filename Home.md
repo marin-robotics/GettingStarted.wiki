@@ -16,6 +16,7 @@ We use PROS instead of Vexcode:
 ## Useful documentation
 
 - [Purdue Sigbots](https://wiki.purduesigbots.com/) - this is the best online documentation I've found so far (hardware, PROS, Okapi)
+- [Vexforum](https://www.vexforum.com/)
 
 ## Experimental Resources
 - [LemLib](https://github.com/LemLib/LemLib) "An easy to use and feature-rich PROS template for the Vex V5"
